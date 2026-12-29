@@ -3,8 +3,8 @@ title: GitHubの草を枯らす方法
 tags:
   - GitHub
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-29T23:33:30+09:00'
+id: bd3e5f893e31309bd199
 organization_url_name: null
 slide: false
 ignorePublish: false
